@@ -92,6 +92,18 @@ These are the projects I want visitors to explore first:
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=patilpiyush2022-sketch&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
 </div>
 
+## Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patilpiyush2022-sketch/patilpiyush2022-sketch/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/patilpiyush2022-sketch/patilpiyush2022-sketch/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/patilpiyush2022-sketch/patilpiyush2022-sketch/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+> The animation will appear after the GitHub Actions workflow completes its first successful run. You can start it manually from the **Actions** tab.
+
 ## Current Focus
 
 - Building reliable AI applications with useful, testable features.
